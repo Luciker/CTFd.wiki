@@ -23,6 +23,9 @@ docker-compose up
 ```
 
 CTFd will be running on http://localhost:8000.
+You may need to create a `.ctfd_secret_key` file 
+
+`python -c "import os; print repr(os.urandom(64))" > CTFd/.ctfd_secret_key`
 
 Alternatively, if you wish to use a more development like setup, you can use the Flask debug server. 
 
